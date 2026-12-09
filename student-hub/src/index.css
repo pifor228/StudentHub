@@ -155,3 +155,52 @@ code {
 .task span {
   cursor: pointer;
 }
+
+.course-catalog {
+  margin-top: 30px;
+}
+
+.cart {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.cart p {
+  margin: 10px 0;
+}
+
+.cart button {
+  padding: 10px 15px;
+  background: #20243a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.course-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.course-card p {
+  margin: 15px 0;
+}
+
+.course-card button {
+  padding: 10px 15px;
+  background: #20243a;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}

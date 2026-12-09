@@ -1,6 +1,9 @@
 import Counter from "../components/Counter"
 import SuperCounter from "../components/SuperCounter"
 import Todo from "../components/Todo"
+import CourseCatalog from "../components/CourseCatalog"
+
+
 function Dashboard() {
   return (
     <div className="dashboard">
@@ -12,6 +15,7 @@ function Dashboard() {
             <Counter step={5} title="Бонусные быллы"/>
             <SuperCounter step={10} title="Супер баллы"/>
             <Todo/>
+            <CourseCatalog/>
         </div>
     </div>
   )
